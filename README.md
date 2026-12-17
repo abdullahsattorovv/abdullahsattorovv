@@ -4,14 +4,17 @@
 
 I build and evaluate machine-learning systems, from reproducible experiments to deployable inference services. My public work focuses on model evaluation, uncertainty, calibrated predictions, and reliable ML infrastructure.
 
-## Selected work
+## Engineering and research work
 
 | Project | Focus |
 | --- | --- |
 | [MedicalAI](https://github.com/Abdullah6446469/MedicalAI) | Calibrated risk modeling, subgroup evaluation, and conformal referral on a small public benchmark. Research demonstration only; not for clinical use. |
 | [FastAPI ONNX Inference Service](https://github.com/Abdullah6446469/fastapi_learning) | Asynchronous inference, bounded micro-batching, backpressure, Prometheus metrics, and PyTorch-to-ONNX parity. |
-| [NEAT Flappy Bird](https://github.com/Abdullah6446469/AI-trained-Game) | Headless neuroevolution with seeded evaluation, replay, and a multi-seed experiment report. The repository credits its tutorial foundation. |
-| [Self-Driving Car Simulation](https://github.com/Abdullah6446469/SelfDrivingCar) | Browser-based ray-casting sensors and an evolutionary neural policy. The repository credits its tutorial foundation. |
+
+## Algorithmic simulations
+
+- [NEAT Flappy Bird](https://github.com/Abdullah6446469/AI-trained-Game): Headless neuroevolution with seeded evaluation, replay, and a multi-seed experiment report. The repository credits its tutorial foundation.
+- [Self-Driving Car Simulation](https://github.com/Abdullah6446469/SelfDrivingCar): Browser-based ray-casting sensors and an evolutionary neural policy. The repository credits its tutorial foundation.
 
 ## Engineering focus
 
