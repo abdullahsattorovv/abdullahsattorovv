@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer · AI Researcher**
 
-I build and evaluate machine-learning systems, from reproducible experiments to deployable inference services. My public work focuses on model evaluation, uncertainty, calibrated predictions, and reliable ML infrastructure.
+I build and evaluate machine-learning systems, from reproducible experiments to deployable inference services. My public work focuses on model evaluation, uncertainty, calibrated predictions, distribution-shift monitoring, and reliable ML infrastructure.
 
 ## Engineering and research work
 
@@ -10,6 +10,7 @@ I build and evaluate machine-learning systems, from reproducible experiments to 
 | --- | --- |
 | [MedicalAI](https://github.com/Abdullah6446469/MedicalAI) | Calibrated risk modeling, subgroup evaluation, and conformal referral on a small public benchmark. Research demonstration only; not for clinical use. |
 | [FastAPI ONNX Inference Service](https://github.com/Abdullah6446469/fastapi_learning) | Asynchronous inference, bounded micro-batching, backpressure, Prometheus metrics, and PyTorch-to-ONNX parity. |
+| [shiftwatch](https://github.com/Abdullah6446469/shiftwatch) | Dataset-shift detectors (PSI, KS, MMD, classifier two-sample test) and label-free accuracy estimation (ATC), with a seeded benchmark that reports false-positive rates, power, and where each method fails. |
 
 ## Algorithmic simulations
 
