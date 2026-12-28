@@ -8,14 +8,14 @@ I build and evaluate machine-learning systems, from reproducible experiments to 
 
 | Project | Focus |
 | --- | --- |
-| [MedicalAI](https://github.com/Abdullah6446469/MedicalAI) | Calibrated risk modeling, subgroup evaluation, and conformal referral on a small public benchmark. Research demonstration only; not for clinical use. |
-| [FastAPI ONNX Inference Service](https://github.com/Abdullah6446469/fastapi_learning) | Asynchronous inference, bounded micro-batching, backpressure, Prometheus metrics, and PyTorch-to-ONNX parity. |
-| [shiftwatch](https://github.com/Abdullah6446469/shiftwatch) | Dataset-shift detectors (PSI, KS, MMD, classifier two-sample test) and label-free accuracy estimation (ATC), with a seeded benchmark that reports false-positive rates, power, and where each method fails. |
+| [MedicalAI](https://github.com/AbdullahSattorovv/MedicalAI) | Calibrated risk modeling and conformal referral, compared over 30 splits, where logistic regression beats a neural network. Research demonstration on a small public dataset; not for clinical use. |
+| [FastAPI ONNX Inference Service](https://github.com/AbdullahSattorovv/fastapi_learning) | Asynchronous inference, bounded micro-batching, backpressure, Prometheus metrics, and PyTorch-to-ONNX parity. |
+| [shiftwatch](https://github.com/AbdullahSattorovv/shiftwatch) | Dataset-shift detectors (PSI, KS, MMD, classifier two-sample test) and label-free accuracy estimation (ATC), with a seeded benchmark that reports false-positive rates, power, and where each method fails. |
 
 ## Algorithmic simulations
 
-- [NEAT Flappy Bird](https://github.com/Abdullah6446469/AI-trained-Game): Headless neuroevolution with seeded evaluation, replay, and a multi-seed experiment report. The repository credits its tutorial foundation.
-- [Self-Driving Car Simulation](https://github.com/Abdullah6446469/SelfDrivingCar): Browser-based ray-casting sensors and an evolutionary neural policy. The repository credits its tutorial foundation.
+- [NEAT Flappy Bird](https://github.com/AbdullahSattorovv/AI-trained-Game): Headless neuroevolution with seeded evaluation, replay, and a multi-seed experiment report. The repository credits its tutorial foundation.
+- [Self-Driving Car Simulation](https://github.com/AbdullahSattorovv/SelfDrivingCar): An evolved neural policy overtakes all traffic without crashing on 94.8% of 500 unseen 2D layouts. [Live demo](https://abdullahsattorovv.github.io/SelfDrivingCar/). The repository credits its tutorial foundation.
 
 ## Engineering focus
 
@@ -27,4 +27,4 @@ I value clear baselines, measurable claims, and honest attribution when work bui
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdullah-s-97ba17285) · [GitHub](https://github.com/Abdullah6446469)
+[LinkedIn](https://www.linkedin.com/in/abdullah-s-97ba17285) · [GitHub](https://github.com/AbdullahSattorovv)
