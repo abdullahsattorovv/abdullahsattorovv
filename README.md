@@ -14,7 +14,7 @@ I build and evaluate machine-learning systems, from reproducible experiments to 
 
 ## Algorithmic simulations
 
-- [NEAT Flappy Bird](https://github.com/AbdullahSattorovv/AI-trained-Game): Headless neuroevolution with seeded evaluation, replay, and a multi-seed experiment report. The repository credits its tutorial foundation.
+- [Neuroevolution Lab](https://github.com/AbdullahSattorovv/neuroevolution-lab): NEAT agent with a held-out robustness benchmark and a [browser demo](https://abdullahsattorovv.github.io/neuroevolution-lab/). The repository credits its tutorial foundation.
 - [Self-Driving Car Simulation](https://github.com/AbdullahSattorovv/SelfDrivingCar): An evolved neural policy overtakes all traffic without crashing on 94.8% of 500 unseen 2D layouts. [Live demo](https://abdullahsattorovv.github.io/SelfDrivingCar/). The repository credits its tutorial foundation.
 
 ## Engineering focus
