@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer · Applied AI Research**
 
-Machine Learning Engineer at **verido.ai** and BSc student in Artificial Intelligence, based in Khujand, Tajikistan.
+Machine Learning Engineer at **verido.ai** and BSc student in Artificial Intelligence, based in Tajikistan.
 
 I build and evaluate machine learning systems with an emphasis on **reliability and generalization**: model calibration, uncertainty estimation, dataset shift, and robustness. My work combines empirical research, reproducible experiments, and practical demos and services.
 
