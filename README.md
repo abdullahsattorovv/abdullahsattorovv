@@ -26,13 +26,6 @@ Diffusion-based visual prompting that cuts the character error rate of a frozen 
 | [ai-driver](https://github.com/abdullahsattorovv/ai-driver) | Neuroevolution driving agent in plain JavaScript, with sensor-fault tests |
 | [rps-opponent-modeling](https://github.com/abdullahsattorovv/rps-opponent-modeling) | Online opponent modeling with an ensemble of context predictors |
 
-## Web
-
-| Project | What it does |
-| --- | --- |
-| [portfolio](https://github.com/abdullahsattorovv/portfolio) | React portfolio with live ML demos |
-| [iaeste-khujand](https://github.com/abdullahsattorovv/iaeste-khujand) | [Website](https://iaeste-khujand.pages.dev/) for the IAESTE Khujand Local Committee |
-
 ## Toolkit
 
 Python · PyTorch · NumPy · scikit-learn · FastAPI · ONNX Runtime · Docker · GitHub Actions
