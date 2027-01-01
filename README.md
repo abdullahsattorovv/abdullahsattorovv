@@ -13,7 +13,7 @@ S. Samandarov, N. Ismoiljonov, **A. Sattorov**, T. Sabyrbayev · arXiv, 2026
 
 Diffusion-based visual prompting that cuts the character error rate of a frozen OCR model by 10.6% (relative) on 300k degraded synthetic images.
 
-## Selected Projects
+## ML Projects
 
 | Project | What it does |
 | --- | --- |
@@ -22,6 +22,16 @@ Diffusion-based visual prompting that cuts the character error rate of a frozen 
 | [neuroevolution-lab](https://github.com/abdullahsattorovv/neuroevolution-lab) | Neuroevolution vs. PPO when the task changes |
 | [alphazero-tictactoe](https://github.com/abdullahsattorovv/alphazero-tictactoe) | Self-play policy-value network with MCTS, checked against an exact solver |
 | [ai-handwriting-calculator](https://github.com/abdullahsattorovv/ai-handwriting-calculator) | CNN trained from scratch in NumPy, running in the browser (98.61% on MNIST test digits) |
+| [gradient-lab](https://github.com/abdullahsattorovv/gradient-lab) | Interactive AI course with a transformer interpretability study (built on a forked repository) |
+| [ai-driver](https://github.com/abdullahsattorovv/ai-driver) | Neuroevolution driving agent in plain JavaScript, with sensor-fault tests |
+| [rps-opponent-modeling](https://github.com/abdullahsattorovv/rps-opponent-modeling) | Online opponent modeling with an ensemble of context predictors |
+
+## Web
+
+| Project | What it does |
+| --- | --- |
+| [portfolio](https://github.com/abdullahsattorovv/portfolio) | React portfolio with live ML demos |
+| [iaeste-khujand](https://github.com/abdullahsattorovv/iaeste-khujand) | [Website](https://iaeste-khujand.pages.dev/) for the IAESTE Khujand Local Committee |
 
 ## Toolkit
 
